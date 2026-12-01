@@ -1026,8 +1026,8 @@
 506;1/12/2026;10:00:00;Obra;LUNARDI- PUEBLA TORRE 0 Y TORRE 1                 ;;juan pablo gutierrez;Obra - Entrega programada;llevar los ventiladores;Mercado_Juan;Pick_up_HILUX_HLN556;;Finalizado OK;1/12/2026 16:26;;01:00:00;11:00:00;;;NO
 507;1/12/2026;09:15:00;Proveedor;PRODEL;AV.SABATTINI 2373 - RIO CUARTO;maura rodriguez;Retiro Proveedor;gabinete de torre linea;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;1/12/2026 16:26;;01:00:00;10:15:00;;;NO
 508;1/12/2026;14:45:00;Otro;chacarita reciclaje;reverendp padre salvi ;rafael rodriguez;Otro;venta de papel;Mercado_Juan;Pick_up_HILUX_HLN556;;Finalizado OK;1/12/2026 16:26;;02:00:00;16:45:00;;;NO
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
+513;11/12/2026;08:00:00;Otro;FLETES VARIOS ;GERENCIA;suarez damian;Otro;llevar a verificar toyo hilux de damian;Mercado_Juan;Otros;;Agendado;1/12/2026 17:20;;01:00:00;09:00:00;;;SI
+514;11/12/2026;10:00:00;Otro;FLETES VARIOS ;GERENCIA;lunardi gisela;Otro;verificar toyota corolla;Bertorello_Leonel;Otros;;Agendado;1/12/2026 17:20;;01:00:00;11:00:00;;;SI
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
