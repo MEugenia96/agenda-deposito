@@ -1016,8 +1016,8 @@
 508;01/12/2026;14:45:00;Otro;chacarita reciclaje;reverendp padre salvi ;rafael rodriguez;Otro;venta de papel;Mercado_Juan;Pick_up_HILUX_HLN556;;Agendado;1/12/2026 07:48;;02:00:00;16:45:00;;;NO
 510;02/12/2026;15:45:00;Obra;BOEHLER CASTRO - DESARROLLO ELA                   ;;ali chaijale;Obra - Entrega programada;traslado de herramientas carpio;Mercado_Juan;Camion710_LNY664;;Agendado;1/12/2026 08:15;;02:00:00;17:45:00;;;SI
 511;02/12/2026;09:15:00;Obra;ING LUNARDI SRL- TORRE LÍNEA;;ocampo martin;Obra - Entrega programada;retirar pintura asfaltica ;Mercado_Juan;Ford350_VXJ313;;Agendado;1/12/2026 11:42;;02:00:00;11:15:00;;;SI
-509;03/12/2026;08:30:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;ali chaijale;Obra - Entrega programada;entrega de material;Mercado_Juan;Camion710_LNY664;;Agendado;1/12/2026 08:13;;02:00:00;10:30:00;;;SI
-512;04/12/2026;08:30:00;Obra;ING LUNARDI SRL- TORRE LÍNEA;;ocampo martin;Otro;dejar acoplado para cargar material sobrante;Mercado_Juan;Camion710_LNY664;;Agendado;1/12/2026 16:00;;03:00:00;11:30:00;;;SI
+515;02/12/2026;08:45:00;Otro;PROVEDORES VARIOS;VARIOS;maura rodriguez;Obra - Entrega urgente;retirar 10 bolsas de pegamento y ladrillo de gomez;Bertorello_Leonel;Pick_up_HILUX_HLN556;;Agendado;2/12/2026 07:49;;02:00:00;10:45:00;;;SI
+516;02/12/2026;15:00:00;Otro;MIXON TALLER ;JULIAN MAIDANA;JUAN MERCADO;Otro;RETIRAR CAMIOM DEL SERVI;Mercado_Juan;Camion710_LNY664;;Agendado;2/12/2026 07:53;;01:00:00;16:00:00;;;SI
 503;1/12/2026;08:15:00;Proveedor;M DONZELLI;RUTA NACIONAL Nø 8 KM.608.5 - RIO CUARTO;emanuel centeno;Retiro Proveedor;retirar compriband sinsoidal;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;1/12/2026 16:25;;02:00:00;10:15:00;;;NO
 504;1/12/2026;11:00:00;Proveedor;VETERINARIA EL MOLINO;FRAY DONATTI 240 - RIO CUARTO;rafael rodriguez;Retiro Proveedor;alimento para perros;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;1/12/2026 16:25;;00:30:00;11:30:00;;;NO
 504;1/12/2026;11:00:00;Proveedor;VETERINARIA EL MOLINO;FRAY DONATTI 240 - RIO CUARTO;rafael rodriguez;Retiro Proveedor;alimento para perros;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;1/12/2026 16:26;;00:30:00;11:30:00;;;NO
@@ -1026,11 +1026,11 @@
 506;1/12/2026;10:00:00;Obra;LUNARDI- PUEBLA TORRE 0 Y TORRE 1                 ;;juan pablo gutierrez;Obra - Entrega programada;llevar los ventiladores;Mercado_Juan;Pick_up_HILUX_HLN556;;Finalizado OK;1/12/2026 16:26;;01:00:00;11:00:00;;;NO
 507;1/12/2026;09:15:00;Proveedor;PRODEL;AV.SABATTINI 2373 - RIO CUARTO;maura rodriguez;Retiro Proveedor;gabinete de torre linea;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;1/12/2026 16:26;;01:00:00;10:15:00;;;NO
 508;1/12/2026;14:45:00;Otro;chacarita reciclaje;reverendp padre salvi ;rafael rodriguez;Otro;venta de papel;Mercado_Juan;Pick_up_HILUX_HLN556;;Finalizado OK;1/12/2026 16:26;;02:00:00;16:45:00;;;NO
+517;02/12/2026;10:30:00;Otro;PROVEDORES VARIOS;VARIOS;EMANUEL PERUCHIN;Retiro Proveedor;RPRODEL TKT RADIO ELECTRON;Bertorello_Leonel;Pick_up_HILUX_HLN556;;Agendado;2/12/2026 07:56;;02:00:00;12:30:00;;;SI
+509;03/12/2026;08:30:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;ali chaijale;Obra - Entrega programada;entrega de material;Mercado_Juan;Camion710_LNY664;;Agendado;1/12/2026 08:13;;02:00:00;10:30:00;;;SI
+512;04/12/2026;08:30:00;Obra;ING LUNARDI SRL- TORRE LÍNEA;;ocampo martin;Otro;dejar acoplado para cargar material sobrante;Mercado_Juan;Camion710_LNY664;;Agendado;1/12/2026 16:00;;03:00:00;11:30:00;;;SI
 513;11/12/2026;08:00:00;Otro;FLETES VARIOS ;GERENCIA;suarez damian;Otro;llevar a verificar toyo hilux de damian;Mercado_Juan;Otros;;Agendado;1/12/2026 17:20;;01:00:00;09:00:00;;;SI
 514;11/12/2026;10:00:00;Otro;FLETES VARIOS ;GERENCIA;lunardi gisela;Otro;verificar toyota corolla;Bertorello_Leonel;Otros;;Agendado;1/12/2026 17:20;;01:00:00;11:00:00;;;SI
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
