@@ -1036,22 +1036,22 @@
 515;2/12/2026;08:45:00;Otro;PROVEDORES VARIOS;VARIOS;maura rodriguez;Obra - Entrega urgente;retirar 10 bolsas de pegamento y ladrillo de gomez;Bertorello_Leonel;Pick_up_HILUX_HLN556;;Finalizado OK;3/12/2026 11:01;;02:00:00;10:45:00;;;NO
 516;2/12/2026;15:00:00;Otro;MIXON TALLER ;JULIAN MAIDANA;JUAN MERCADO;Otro;RETIRAR CAMIOM DEL SERVI;Mercado_Juan;Camion710_LNY664;;Finalizado OK;3/12/2026 11:01;;01:00:00;16:00:00;;;NO
 517;2/12/2026;10:30:00;Otro;PROVEDORES VARIOS;VARIOS;EMANUEL PERUCHIN;Retiro Proveedor;RPRODEL TKT RADIO ELECTRON;Bertorello_Leonel;Pick_up_HILUX_HLN556;;Finalizado OK;3/12/2026 11:01;;02:00:00;12:30:00;;;NO
-518;04/12/2026;09:15:00;Proveedor;PINTURERIA COLORPINT;AV MARCELO T DE ALVEAR 632 - RIO CUARTO;rafael rodriguez;Otro;retirar material faltante;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;3/12/2026 11:02;;01:00:00;10:15:00;;;SI
-519;04/12/2026;08:15:00;Obra;CROATTO - CORDON CUNETA                           ;;ali chaijale;Obra - Entrega programada;llevar hierros y fenolicos;Mercado_Juan;Pick_up_HILUX_HLN556;;Agendado;3/12/2026 11:03;;02:00:00;10:15:00;;;SI
-524;04/12/2026;08:15:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;eduardo coniglio;Retiro Proveedor;retirar martillo 30 kg;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;3/12/2026 17:16;;02:00:00;10:15:00;;;SI
+518;04/12/2026;09:15:00;Proveedor;PINTURERIA COLORPINT;AV MARCELO T DE ALVEAR 632 - RIO CUARTO;rafael rodriguez;Otro;retirar material faltante;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;3/12/2026 11:02;;01:00:00;10:15:00;;;NO
+519;04/12/2026;08:15:00;Obra;CROATTO - CORDON CUNETA                           ;;ali chaijale;Obra - Entrega programada;llevar hierros y fenolicos;Mercado_Juan;Pick_up_HILUX_HLN556;;Agendado;3/12/2026 11:03;;02:00:00;10:15:00;;;NO
+524;04/12/2026;08:15:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;eduardo coniglio;Retiro Proveedor;retirar martillo 30 kg;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;3/12/2026 17:16;;02:00:00;10:15:00;;;NO
 523;07/12/2026;08:45:00;Proveedor;BERTERO MATERIALES;AV MARCELO T DE ALVEAR 1712 - RIO CUARTO;mercado jose;Retiro Proveedor;retirar bujes faltantes de bronce ;Rodriguez_Rafael;Pick up KANGOO_JJY978;;Agendado;3/12/2026 17:12;;02:00:00;10:45:00;;;SI
+526;07/12/2026;09:45:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;eduardo coniglio;Obra - Entrega programada;enbolsar 50 bol arena saradeada;Mercado_Juan;Pick_up_HILUX_HLN556;;Agendado;7/12/2026 07:50;;02:00:00;11:45:00;;;SI
 522;09/12/2026;07:30:00;Proveedor;ARENA;RUTA NAC. 36 KM 696 - LOS CONDORES;rodrigo villareal;Obra - Entrega programada;retirar un palet de bordillos;Mercado_Juan;Camion710_LNY664;;Agendado;3/12/2026 17:10;;03:00:00;10:30:00;;;SI
 525;09/12/2026;10:15:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;ali chaijale;Obra - Entrega programada;llevar materiales varrios;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;4/12/2026 13:22;;01:00:00;11:15:00;;;SI
-513;11/12/2026;08:00:00;Otro;FLETES VARIOS ;GERENCIA;suarez damian;Otro;llevar a verificar toyo hilux de damian;Mercado_Juan;Otros;;Agendado;1/12/2026 17:20;;01:00:00;09:00:00;;;SI
 520;3/12/2026;10:45:00;Obra;LUNARDI- PUEBLA TORRE 0 Y TORRE 1                 ;;facundo nuñez;Obra - Entrega urgente;ver compactador;Balmaceda_Luis;Pick_up_HILUX_HLN556;;Finalizado OK;4/12/2026 09:49;;02:00:00;12:45:00;;;NO
 509;3/12/2026;08:30:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;ali chaijale;Obra - Entrega programada;entrega de material;Mercado_Juan;Camion710_LNY664;;Finalizado OK;4/12/2026 09:49;;02:00:00;10:30:00;;;NO
 521;3/12/2026;09:30:00;Otro;PROVEDORES VARIOS;VARIOS;torre linea y modulos;Obra - Entrega programada;varios materiales;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;4/12/2026 09:49;;03:00:00;12:30:00;;;NO
 512;4/12/2026;08:30:00;Obra;ING LUNARDI SRL- TORRE LÍNEA;;ocampo martin;Otro;dejar acoplado para cargar material sobrante;Mercado_Juan;Camion710_LNY664;;Finalizado OK;4/12/2026 09:50;;03:00:00;11:30:00;;;NO
+513;11/12/2026;08:00:00;Otro;FLETES VARIOS ;GERENCIA;suarez damian;Otro;llevar a verificar toyo hilux de damian;Mercado_Juan;Otros;;Agendado;1/12/2026 17:20;;01:00:00;09:00:00;;;SI
+518;4/12/2026;09:15:00;Proveedor;PINTURERIA COLORPINT;AV MARCELO T DE ALVEAR 632 - RIO CUARTO;rafael rodriguez;Otro;retirar material faltante;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;7/12/2026 07:47;;01:00:00;10:15:00;;;NO
+519;4/12/2026;08:15:00;Obra;CROATTO - CORDON CUNETA                           ;;ali chaijale;Obra - Entrega programada;llevar hierros y fenolicos;Mercado_Juan;Pick_up_HILUX_HLN556;;Finalizado OK;7/12/2026 07:47;;02:00:00;10:15:00;;;NO
+524;4/12/2026;08:15:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;eduardo coniglio;Retiro Proveedor;retirar martillo 30 kg;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;7/12/2026 07:47;;02:00:00;10:15:00;;;NO
 514;11/12/2026;10:00:00;Otro;FLETES VARIOS ;GERENCIA;lunardi gisela;Otro;verificar toyota corolla;Bertorello_Leonel;Otros;;Agendado;1/12/2026 17:20;;01:00:00;11:00:00;;;SI
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
