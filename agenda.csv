@@ -1058,15 +1058,15 @@
 526;7/12/2026;09:45:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;eduardo coniglio;Obra - Entrega programada;enbolsar 50 bol arena saradeada;Mercado_Juan;Pick_up_HILUX_HLN556;;Finalizado OK;7/12/2026 15:45;;02:00:00;11:45:00;;;NO
 525;9/12/2026;10:15:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;ali chaijale;Obra - Entrega programada;llevar materiales varrios;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;7/12/2026 15:45;;01:00:00;11:15:00;;;NO
 532;10/12/2026;14:30:00;Proveedor;BERTERO MATERIALES;AV MARCELO T DE ALVEAR 1712 - RIO CUARTO;RAFAEL RODRIGUEZ;Otro;MATERIAL PENDIENTE ;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;9/12/2026 12:13;;01:00:00;15:30:00;;;SI
+534;10/12/2026;10:00:00;Proveedor;DE PLANO;RUTA A005 ESQ. PTE. PERON (OESTE) - RIO CUARTO;MAURA RODRIGUEZ;Otro;MATERIAL DE ELA;Mercado_Juan;Camion710_LNY664;;Agendado;9/12/2026 16:51;;01:00:00;11:00:00;;;SI
 513;11/12/2026;08:00:00;Otro;FLETES VARIOS ;GERENCIA;suarez damian;Otro;llevar a verificar toyo hilux de damian;Mercado_Juan;Otros;;Agendado;1/12/2026 17:20;;01:00:00;09:00:00;;;SI
 514;11/12/2026;10:00:00;Otro;FLETES VARIOS ;GERENCIA;lunardi gisela;Otro;verificar toyota corolla;Bertorello_Leonel;Otros;;Agendado;1/12/2026 17:20;;01:00:00;11:00:00;;;SI
-530;11/12/2026;10:30:00;Proveedor;PINTURERIAS REX SA - RIO CUARTO;AV SABATTINI 1956 - RIO CUARTO;rafael rodriguez;Retiro Proveedor;retirar antioxido y pinceles ;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;9/12/2026 08:05;;01:00:00;11:30:00;;;SI
 522;9/12/2026;07:30:00;Proveedor;ARENA;RUTA NAC. 36 KM 696 - LOS CONDORES;rodrigo villareal;Obra - Entrega programada;retirar un palet de bordillos;Mercado_Juan;Camion710_LNY664;;Finalizado OK;9/12/2026 16:42;;03:00:00;10:30:00;;;NO
 527;9/12/2026;09:30:00;Proveedor;DARTE SAS;WASHINGTON GEORGE 1346 - RIO CUARTO;maura rodriguez;Retiro Proveedor;retirar plegados de darte de moldes;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;9/12/2026 16:42;;01:00:00;10:30:00;;;NO
 528;9/12/2026;10:00:00;Proveedor;BERTERO MATERIALES;AV MARCELO T DE ALVEAR 1712 - RIO CUARTO;rafael rodriguez;Obra - Entrega programada;retirar material faltante linea;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;9/12/2026 16:42;;01:00:00;11:00:00;;;NO
 531;9/12/2026;14:30:00;Otro;PROVEDORES VARIOS;VARIOS;MERCADO JOSE;Retiro Proveedor;MATERIALES VARIOS TORRE LINEA;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;9/12/2026 16:42;;02:00:00;16:30:00;;;NO
+530;11/12/2026;10:30:00;Proveedor;PINTURERIAS REX SA - RIO CUARTO;AV SABATTINI 1956 - RIO CUARTO;rafael rodriguez;Retiro Proveedor;retirar antioxido y pinceles ;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;9/12/2026 08:05;;01:00:00;11:30:00;;;SI
 533;11/12/2026;11:00:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;EDUARDO CONIGLIO;Obra - Entrega programada;LLEVAR VIBRADOR Y ALLANADORAS;Mercado_Juan;Camion710_LNY664;;Agendado;9/12/2026 16:44;;01:00:00;12:00:00;;;SI
-;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
