@@ -1053,39 +1053,39 @@
 524;4/12/2026;08:15:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;eduardo coniglio;Retiro Proveedor;retirar martillo 30 kg;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;7/12/2026 07:47;;02:00:00;10:15:00;;;NO
 528;09/12/2026;10:00:00;Proveedor;BERTERO MATERIALES;AV MARCELO T DE ALVEAR 1712 - RIO CUARTO;rafael rodriguez;Obra - Entrega programada;retirar material faltante linea;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;7/12/2026 15:44;;01:00:00;11:00:00;;;NO
 531;09/12/2026;14:30:00;Otro;PROVEDORES VARIOS;VARIOS;MERCADO JOSE;Retiro Proveedor;MATERIALES VARIOS TORRE LINEA;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;9/12/2026 12:12;;02:00:00;16:30:00;;;NO
-529;10/12/2026;14:45:00;Otro;chacarita reciclaje;reverendp padre salvi ;rafael rodriguez;Otro;llevar papel reciclado;Mercado_Juan;Camion710_LNY664;;Agendado;7/12/2026 16:55;;02:00:00;16:45:00;;;SI
+529;10/12/2026;14:45:00;Otro;chacarita reciclaje;reverendp padre salvi ;rafael rodriguez;Otro;llevar papel reciclado;Mercado_Juan;Camion710_LNY664;;Agendado;7/12/2026 16:55;;02:00:00;16:45:00;;;NO
 523;7/12/2026;08:45:00;Proveedor;BERTERO MATERIALES;AV MARCELO T DE ALVEAR 1712 - RIO CUARTO;mercado jose;Retiro Proveedor;retirar bujes faltantes de bronce ;Rodriguez_Rafael;Pick up KANGOO_JJY978;;Finalizado OK;7/12/2026 15:45;;02:00:00;10:45:00;;;NO
 526;7/12/2026;09:45:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;eduardo coniglio;Obra - Entrega programada;enbolsar 50 bol arena saradeada;Mercado_Juan;Pick_up_HILUX_HLN556;;Finalizado OK;7/12/2026 15:45;;02:00:00;11:45:00;;;NO
 525;9/12/2026;10:15:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;ali chaijale;Obra - Entrega programada;llevar materiales varrios;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;7/12/2026 15:45;;01:00:00;11:15:00;;;NO
 532;10/12/2026;14:30:00;Proveedor;BERTERO MATERIALES;AV MARCELO T DE ALVEAR 1712 - RIO CUARTO;RAFAEL RODRIGUEZ;Otro;MATERIAL PENDIENTE ;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;9/12/2026 12:13;;01:00:00;15:30:00;;;NO
 534;10/12/2026;10:00:00;Proveedor;DE PLANO;RUTA A005 ESQ. PTE. PERON (OESTE) - RIO CUARTO;MAURA RODRIGUEZ;Otro;MATERIAL DE ELA;Mercado_Juan;Camion710_LNY664;;Agendado;9/12/2026 16:51;;01:00:00;11:00:00;;;NO
 535;10/12/2026;09:15:00;Otro;DEPOSITO TRABAJOS VARIOS;DEPOSITO CENTRAL ATTUS;emanuel peruchin;Otro;pintado de columnas de cochera;Bertorello_Leonel;Otros;;Agendado;10/12/2026 07:48;;02:00:00;11:15:00;;;NO
-536;10/12/2026;14:30:00;Otro;FLETES VARIOS ;GERENCIA;MAURO LUNARDI;Otro;LLEVAR ALA QUINTA BOLONTE CAÑO DE FUNDICION;Mercado_Juan;Camion710_LNY664;;Agendado;10/12/2026 09:35;;02:00:00;16:30:00;;;SI
+536;10/12/2026;14:30:00;Otro;FLETES VARIOS ;GERENCIA;MAURO LUNARDI;Otro;LLEVAR ALA QUINTA BOLONTE CAÑO DE FUNDICION;Mercado_Juan;Camion710_LNY664;;Agendado;10/12/2026 09:35;;02:00:00;16:30:00;;;NO
 522;9/12/2026;07:30:00;Proveedor;ARENA;RUTA NAC. 36 KM 696 - LOS CONDORES;rodrigo villareal;Obra - Entrega programada;retirar un palet de bordillos;Mercado_Juan;Camion710_LNY664;;Finalizado OK;9/12/2026 16:42;;03:00:00;10:30:00;;;NO
 527;9/12/2026;09:30:00;Proveedor;DARTE SAS;WASHINGTON GEORGE 1346 - RIO CUARTO;maura rodriguez;Retiro Proveedor;retirar plegados de darte de moldes;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;9/12/2026 16:42;;01:00:00;10:30:00;;;NO
 528;9/12/2026;10:00:00;Proveedor;BERTERO MATERIALES;AV MARCELO T DE ALVEAR 1712 - RIO CUARTO;rafael rodriguez;Obra - Entrega programada;retirar material faltante linea;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;9/12/2026 16:42;;01:00:00;11:00:00;;;NO
 531;9/12/2026;14:30:00;Otro;PROVEDORES VARIOS;VARIOS;MERCADO JOSE;Retiro Proveedor;MATERIALES VARIOS TORRE LINEA;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;9/12/2026 16:42;;02:00:00;16:30:00;;;NO
-538;10/12/2026;16:00:00;Proveedor;PINTURERIA COLORPINT;AV MARCELO T DE ALVEAR 632 - RIO CUARTO;MERCADO JOSE;Otro;CAMBI DE MATERIAL;Rodriguez_Rafael;Camion710_LNY664;;Agendado;10/12/2026 14:12;;01:00:00;17:00:00;;;SI
-513;11/12/2026;08:00:00;Otro;FLETES VARIOS ;GERENCIA;suarez damian;Otro;llevar a verificar toyo hilux de damian;Mercado_Juan;Otros;;Agendado;1/12/2026 17:20;;01:00:00;09:00:00;;;SI
-514;11/12/2026;10:00:00;Otro;FLETES VARIOS ;GERENCIA;lunardi gisela;Otro;verificar toyota corolla;Bertorello_Leonel;Otros;;Agendado;1/12/2026 17:20;;01:00:00;11:00:00;;;SI
-530;11/12/2026;10:30:00;Proveedor;PINTURERIAS REX SA - RIO CUARTO;AV SABATTINI 1956 - RIO CUARTO;rafael rodriguez;Retiro Proveedor;retirar antioxido y pinceles ;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;9/12/2026 08:05;;01:00:00;11:30:00;;;SI
-533;11/12/2026;11:00:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;EDUARDO CONIGLIO;Obra - Entrega programada;LLEVAR VIBRADOR Y ALLANADORAS;Mercado_Juan;Camion710_LNY664;;Agendado;9/12/2026 16:44;;01:00:00;12:00:00;;;SI
+538;10/12/2026;16:00:00;Proveedor;PINTURERIA COLORPINT;AV MARCELO T DE ALVEAR 632 - RIO CUARTO;MERCADO JOSE;Otro;CAMBI DE MATERIAL;Rodriguez_Rafael;Camion710_LNY664;;Agendado;10/12/2026 14:12;;01:00:00;17:00:00;;;NO
+513;11/12/2026;08:00:00;Otro;FLETES VARIOS ;GERENCIA;suarez damian;Otro;llevar a verificar toyo hilux de damian;Mercado_Juan;Otros;;Agendado;1/12/2026 17:20;;01:00:00;09:00:00;;;NO
+514;11/12/2026;10:00:00;Otro;FLETES VARIOS ;GERENCIA;lunardi gisela;Otro;verificar toyota corolla;Bertorello_Leonel;Otros;;Agendado;1/12/2026 17:20;;01:00:00;11:00:00;;;NO
+530;11/12/2026;10:30:00;Proveedor;PINTURERIAS REX SA - RIO CUARTO;AV SABATTINI 1956 - RIO CUARTO;rafael rodriguez;Retiro Proveedor;retirar antioxido y pinceles ;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;9/12/2026 08:05;;01:00:00;11:30:00;;;NO
+533;11/12/2026;11:00:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;EDUARDO CONIGLIO;Obra - Entrega programada;LLEVAR VIBRADOR Y ALLANADORAS;Mercado_Juan;Camion710_LNY664;;Agendado;9/12/2026 16:44;;01:00:00;12:00:00;;;NO
 532;10/12/2026;14:30:00;Proveedor;BERTERO MATERIALES;AV MARCELO T DE ALVEAR 1712 - RIO CUARTO;RAFAEL RODRIGUEZ;Otro;MATERIAL PENDIENTE ;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;10/12/2026 14:08;;01:00:00;15:30:00;;;NO
 534;10/12/2026;10:00:00;Proveedor;DE PLANO;RUTA A005 ESQ. PTE. PERON (OESTE) - RIO CUARTO;MAURA RODRIGUEZ;Otro;MATERIAL DE ELA;Mercado_Juan;Camion710_LNY664;;Finalizado OK;10/12/2026 14:09;;01:00:00;11:00:00;;;NO
 535;10/12/2026;09:15:00;Otro;DEPOSITO TRABAJOS VARIOS;DEPOSITO CENTRAL ATTUS;emanuel peruchin;Otro;pintado de columnas de cochera;Bertorello_Leonel;Otros;;Finalizado OK;10/12/2026 14:09;;02:00:00;11:15:00;;;NO
-537;10/112/2026;15:45:00;Proveedor;BROLL CELSO OMAR;MITRE Nø 1635 - RIO CUARTO;MAURA RODRIGUEZ;Retiro Proveedor;RETIRAR FERRITE NEGRO;Mercado_Juan;Pick up KANGOO_JJY978;;Agendado;10/12/2026 14:07;;01:00:00;16:45:00;;;SI
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
+537;10/112/2026;15:45:00;Proveedor;BROLL CELSO OMAR;MITRE Nø 1635 - RIO CUARTO;MAURA RODRIGUEZ;Retiro Proveedor;RETIRAR FERRITE NEGRO;Mercado_Juan;Pick up KANGOO_JJY978;;Agendado;10/12/2026 14:07;;01:00:00;16:45:00;;;NO
+529;10/12/2026;14:45:00;Otro;chacarita reciclaje;reverendp padre salvi ;rafael rodriguez;Otro;llevar papel reciclado;Mercado_Juan;Camion710_LNY664;;Finalizado OK;11/12/2026 14:21;;02:00:00;16:45:00;;;NO
+536;10/12/2026;14:30:00;Otro;FLETES VARIOS ;GERENCIA;MAURO LUNARDI;Otro;LLEVAR ALA QUINTA BOLONTE CAÑO DE FUNDICION;Mercado_Juan;Camion710_LNY664;;Finalizado OK;11/12/2026 14:21;;02:00:00;16:30:00;;;NO
+538;10/12/2026;16:00:00;Proveedor;PINTURERIA COLORPINT;AV MARCELO T DE ALVEAR 632 - RIO CUARTO;MERCADO JOSE;Otro;CAMBI DE MATERIAL;Rodriguez_Rafael;Camion710_LNY664;;Finalizado OK;11/12/2026 14:21;;01:00:00;17:00:00;;;NO
+513;11/12/2026;08:00:00;Otro;FLETES VARIOS ;GERENCIA;suarez damian;Otro;llevar a verificar toyo hilux de damian;Mercado_Juan;Otros;;Finalizado OK;11/12/2026 14:21;;01:00:00;09:00:00;;;NO
+514;11/12/2026;10:00:00;Otro;FLETES VARIOS ;GERENCIA;lunardi gisela;Otro;verificar toyota corolla;Bertorello_Leonel;Otros;;Finalizado OK;11/12/2026 14:21;;01:00:00;11:00:00;;;NO
+530;11/12/2026;10:30:00;Proveedor;PINTURERIAS REX SA - RIO CUARTO;AV SABATTINI 1956 - RIO CUARTO;rafael rodriguez;Retiro Proveedor;retirar antioxido y pinceles ;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;11/12/2026 14:21;;01:00:00;11:30:00;;;NO
+533;11/12/2026;11:00:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;EDUARDO CONIGLIO;Obra - Entrega programada;LLEVAR VIBRADOR Y ALLANADORAS;Mercado_Juan;Camion710_LNY664;;Finalizado OK;11/12/2026 14:22;;01:00:00;12:00:00;;;NO
+537;10/112/2026;15:45:00;Proveedor;BROLL CELSO OMAR;MITRE Nø 1635 - RIO CUARTO;MAURA RODRIGUEZ;Retiro Proveedor;RETIRAR FERRITE NEGRO;Mercado_Juan;Pick up KANGOO_JJY978;;Finalizado OK;11/12/2026 14:22;;01:00:00;16:45:00;;;NO
+542;11/12/2026;16:15:00;Otro;METALGURGICA CUFRE;SALTA  789;maura rodriguez;Obra - Entrega programada;dejar plegado mas pintura mas boqueta;Mercado_Juan;Camion710_LNY664;;Agendado;11/12/2026 14:33;;01:00:00;17:15:00;;;SI
+539;14/12/2026;08:30:00;Proveedor;MIXON;JULIAN MAIDANA 2351 - RIO CUARTO;martin ocampo;Obra - Entrega programada;retirar 1 palada piedra partida;Mercado_Juan;Ford350_VXJ313;;Agendado;11/12/2026 14:23;;02:00:00;10:30:00;;;SI
+540;14/12/2026;14:15:00;Otro;FLETES VARIOS ;GERENCIA;ali chaijale;Otro;calle san juan 420 perfiles ipn 140;Mercado_Juan;Camion710_LNY664;;Agendado;11/12/2026 14:26;;01:00:00;15:15:00;;;SI
+541;14/12/2026;10:15:00;Proveedor;PINTURERIA COLORPINT;AV MARCELO T DE ALVEAR 632 - RIO CUARTO;rafael rodriguez;Retiro Proveedor;retirar material faltante de enduidos 4 latas x 20;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;11/12/2026 14:31;;01:00:00;11:15:00;;;SI
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
