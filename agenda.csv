@@ -1082,12 +1082,12 @@
 530;11/12/2026;10:30:00;Proveedor;PINTURERIAS REX SA - RIO CUARTO;AV SABATTINI 1956 - RIO CUARTO;rafael rodriguez;Retiro Proveedor;retirar antioxido y pinceles ;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;11/12/2026 14:21;;01:00:00;11:30:00;;;NO
 533;11/12/2026;11:00:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;EDUARDO CONIGLIO;Obra - Entrega programada;LLEVAR VIBRADOR Y ALLANADORAS;Mercado_Juan;Camion710_LNY664;;Finalizado OK;11/12/2026 14:22;;01:00:00;12:00:00;;;NO
 537;10/112/2026;15:45:00;Proveedor;BROLL CELSO OMAR;MITRE Nø 1635 - RIO CUARTO;MAURA RODRIGUEZ;Retiro Proveedor;RETIRAR FERRITE NEGRO;Mercado_Juan;Pick up KANGOO_JJY978;;Finalizado OK;11/12/2026 14:22;;01:00:00;16:45:00;;;NO
-542;11/12/2026;16:15:00;Otro;METALGURGICA CUFRE;SALTA  789;maura rodriguez;Obra - Entrega programada;dejar plegado mas pintura mas boqueta;Mercado_Juan;Camion710_LNY664;;Agendado;11/12/2026 14:33;;01:00:00;17:15:00;;;SI
+542;11/12/2026;16:15:00;Otro;METALGURGICA CUFRE;SALTA  789;maura rodriguez;Obra - Entrega programada;dejar plegado mas pintura mas boqueta;Mercado_Juan;Camion710_LNY664;;Agendado;11/12/2026 14:33;;01:00:00;17:15:00;;;NO
 539;14/12/2026;08:30:00;Proveedor;MIXON;JULIAN MAIDANA 2351 - RIO CUARTO;martin ocampo;Obra - Entrega programada;retirar 1 palada piedra partida;Mercado_Juan;Ford350_VXJ313;;Agendado;11/12/2026 14:23;;02:00:00;10:30:00;;;SI
 540;14/12/2026;14:15:00;Otro;FLETES VARIOS ;GERENCIA;ali chaijale;Otro;calle san juan 420 perfiles ipn 140;Mercado_Juan;Camion710_LNY664;;Agendado;11/12/2026 14:26;;01:00:00;15:15:00;;;SI
 541;14/12/2026;10:15:00;Proveedor;PINTURERIA COLORPINT;AV MARCELO T DE ALVEAR 632 - RIO CUARTO;rafael rodriguez;Retiro Proveedor;retirar material faltante de enduidos 4 latas x 20;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;11/12/2026 14:31;;01:00:00;11:15:00;;;SI
 543;14/12/2026;09:30:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;eduardo coniglio;Obra - Entrega programada;3 botellones de agua;Mercado_Juan;Pick up KANGOO_JJY978;;Agendado;11/12/2026 15:15;;01:00:00;10:30:00;;;SI
-;;;;;;;;;;;;;;;;;;;
+542;11/12/2026;16:15:00;Otro;METALGURGICA CUFRE;SALTA  789;maura rodriguez;Obra - Entrega programada;dejar plegado mas pintura mas boqueta;Mercado_Juan;Camion710_LNY664;;Finalizado OK;14/12/2026 08:04;;01:00:00;17:15:00;;;NO
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
