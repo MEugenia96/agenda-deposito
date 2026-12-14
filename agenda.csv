@@ -1088,7 +1088,7 @@
 541;14/12/2026;10:15:00;Proveedor;PINTURERIA COLORPINT;AV MARCELO T DE ALVEAR 632 - RIO CUARTO;rafael rodriguez;Retiro Proveedor;retirar material faltante de enduidos 4 latas x 20;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;11/12/2026 14:31;;01:00:00;11:15:00;;;NO
 543;14/12/2026;09:30:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;eduardo coniglio;Obra - Entrega programada;3 botellones de agua;Mercado_Juan;Pick up KANGOO_JJY978;;Agendado;11/12/2026 15:15;;01:00:00;10:30:00;;;NO
 542;11/12/2026;16:15:00;Otro;METALGURGICA CUFRE;SALTA  789;maura rodriguez;Obra - Entrega programada;dejar plegado mas pintura mas boqueta;Mercado_Juan;Camion710_LNY664;;Finalizado OK;14/12/2026 08:04;;01:00:00;17:15:00;;;NO
-545;14/12/2026;15:00:00;Proveedor;BERTERO MATERIALES;AV MARCELO T DE ALVEAR 1712 - RIO CUARTO;emanuel peruchin;Retiro Proveedor;retirar llaves candados;Rodriguez_Rafael;Pick up KANGOO_JJY978;;Agendado;14/12/2026 12:30;;01:00:00;16:00:00;;;SI
+545;14/12/2026;15:00:00;Proveedor;BERTERO MATERIALES;AV MARCELO T DE ALVEAR 1712 - RIO CUARTO;emanuel peruchin;Retiro Proveedor;retirar llaves candados;Rodriguez_Rafael;Pick up KANGOO_JJY978;;Agendado;14/12/2026 12:30;;01:00:00;16:00:00;;;NO
 546;14/12/2026;14:30:00;Proveedor;RADIO ELECTRON;CABRERA Nø 726 - RIO CUARTO;emanuel peruchin;Retiro Proveedor;retirar material de modulos;Mercado_Juan;Camion710_LNY664;;Agendado;14/12/2026 12:32;;01:00:00;15:30:00;;;SI
 547;14/12/2026;15:45:00;Proveedor;CASA PAUNERO;PAUNERO 288 - RIO CUARTO;emanuel peruchin;Retiro Proveedor;retirar bombas mini;Mercado_Juan;Camion710_LNY664;;Agendado;14/12/2026 12:34;;01:00:00;16:45:00;;;SI
 544;15/12/2026;08:30:00;Proveedor;SUAREZ MATIAS JAVIER;JUAN JOSE VALLE 100 - LAS HIGUERAS;abel villagra;Retiro Proveedor;retirar tapas juntas ;Mercado_Juan;Camion710_LNY664;;Agendado;14/12/2026 12:29;;01:30:00;10:00:00;;;SI
@@ -1096,9 +1096,9 @@
 540;14/12/2026;14:15:00;Otro;FLETES VARIOS ;GERENCIA;ali chaijale;Otro;calle san juan 420 perfiles ipn 140;Mercado_Juan;Camion710_LNY664;;Finalizado OK;14/12/2026 12:36;;01:00:00;15:15:00;;;NO
 541;14/12/2026;10:15:00;Proveedor;PINTURERIA COLORPINT;AV MARCELO T DE ALVEAR 632 - RIO CUARTO;rafael rodriguez;Retiro Proveedor;retirar material faltante de enduidos 4 latas x 20;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;14/12/2026 12:36;;01:00:00;11:15:00;;;NO
 543;14/12/2026;09:30:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;eduardo coniglio;Obra - Entrega programada;3 botellones de agua;Mercado_Juan;Pick up KANGOO_JJY978;;Finalizado OK;14/12/2026 12:36;;01:00:00;10:30:00;;;NO
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
+545;14/12/2026;15:00:00;Proveedor;BERTERO MATERIALES;AV MARCELO T DE ALVEAR 1712 - RIO CUARTO;emanuel peruchin;Retiro Proveedor;retirar llaves candados;Rodriguez_Rafael;Pick up KANGOO_JJY978;;Cancelado;14/12/2026 15:12;falta de veiculos;01:00:00;16:00:00;;;NO
+548;15/12/2026;09:15:00;Otro;PROVEDORES VARIOS;VARIOS;santiago bruno;Retiro Proveedor;retirar de tkt  prodel y rex;Mercado_Juan;Camion710_LNY664;;Agendado;14/12/2026 15:14;;02:00:00;11:15:00;;;SI
+549;15/12/2026;10:00:00;Proveedor;BERTERO MATERIALES;AV MARCELO T DE ALVEAR 1712 - RIO CUARTO;emanuel peruchin;Retiro Proveedor;retirar llave candado de 3/4;Rodriguez_Rafael;Pick up KANGOO_JJY978;;Agendado;14/12/2026 15:16;;01:00:00;11:00:00;;;SI
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
