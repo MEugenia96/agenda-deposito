@@ -1102,8 +1102,8 @@
 550;15/12/2026;10:30:00;Obra;BOEHLER CASTRO - DESARROLLO ELA                   ;;santiago bruno;Devolución Proveedor;puntales de stanguet;Mercado_Juan;Camion710_LNY664;;Agendado;14/12/2026 15:37;;02:00:00;12:30:00;;;SI
 546;14/12/2026;14:30:00;Proveedor;RADIO ELECTRON;CABRERA Nø 726 - RIO CUARTO;emanuel peruchin;Retiro Proveedor;retirar material de modulos;Mercado_Juan;Camion710_LNY664;;Finalizado OK;15/12/2026 08:31;;01:00:00;15:30:00;;;NO
 547;14/12/2026;15:45:00;Proveedor;CASA PAUNERO;PAUNERO 288 - RIO CUARTO;emanuel peruchin;Retiro Proveedor;retirar bombas mini;Mercado_Juan;Camion710_LNY664;;Finalizado OK;15/12/2026 08:31;;01:00:00;16:45:00;;;NO
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
+551;16/12/2026;08:15:00;Obra;BOSCO HORACIO - TAMBO SAMPACHO                    ;;agustin aruza;Otro;cargar moldes en mixon;Mercado_Juan;Camion710_LNY664;;Agendado;15/12/2026 11:49;;01:00:00;09:15:00;;;SI
+552;16/12/2026;15:30:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;eduardo coniglio;Otro;retiro de herramientas;Mercado_Juan;Camion710_LNY664;;Agendado;15/12/2026 11:50;;02:00:00;17:30:00;;;SI
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
