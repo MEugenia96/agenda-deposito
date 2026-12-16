@@ -1103,24 +1103,24 @@
 546;14/12/2026;14:30:00;Proveedor;RADIO ELECTRON;CABRERA Nø 726 - RIO CUARTO;emanuel peruchin;Retiro Proveedor;retirar material de modulos;Mercado_Juan;Camion710_LNY664;;Finalizado OK;15/12/2026 08:31;;01:00:00;15:30:00;;;NO
 547;14/12/2026;15:45:00;Proveedor;CASA PAUNERO;PAUNERO 288 - RIO CUARTO;emanuel peruchin;Retiro Proveedor;retirar bombas mini;Mercado_Juan;Camion710_LNY664;;Finalizado OK;15/12/2026 08:31;;01:00:00;16:45:00;;;NO
 551;16/12/2026;08:15:00;Obra;BOSCO HORACIO - TAMBO SAMPACHO                    ;;agustin aruza;Otro;cargar moldes en mixon;Mercado_Juan;Camion710_LNY664;;Agendado;15/12/2026 11:49;;01:00:00;09:15:00;;;NO
-552;16/12/2026;15:30:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;eduardo coniglio;Otro;retiro de herramientas;Mercado_Juan;Camion710_LNY664;;Agendado;15/12/2026 11:50;;02:00:00;17:30:00;;;SI
+552;16/12/2026;15:30:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;eduardo coniglio;Otro;retiro de herramientas;Mercado_Juan;Camion710_LNY664;;Agendado;15/12/2026 11:50;;02:00:00;17:30:00;;;NO
 544;15/12/2026;08:30:00;Proveedor;SUAREZ MATIAS JAVIER;JUAN JOSE VALLE 100 - LAS HIGUERAS;abel villagra;Retiro Proveedor;retirar tapas juntas ;Mercado_Juan;Camion710_LNY664;;Finalizado OK;15/12/2026 16:37;;01:30:00;10:00:00;;;NO
 548;15/12/2026;09:15:00;Otro;PROVEDORES VARIOS;VARIOS;santiago bruno;Retiro Proveedor;retirar de tkt  prodel y rex;Mercado_Juan;Camion710_LNY664;;Finalizado OK;15/12/2026 16:38;;02:00:00;11:15:00;;;NO
 549;15/12/2026;10:00:00;Proveedor;BERTERO MATERIALES;AV MARCELO T DE ALVEAR 1712 - RIO CUARTO;emanuel peruchin;Retiro Proveedor;retirar llave candado de 3/4;Rodriguez_Rafael;Pick up KANGOO_JJY978;;Finalizado OK;15/12/2026 16:38;;01:00:00;11:00:00;;;NO
 550;15/12/2026;10:30:00;Obra;BOEHLER CASTRO - DESARROLLO ELA                   ;;santiago bruno;Devolución Proveedor;puntales de stanguet;Mercado_Juan;Camion710_LNY664;;Finalizado OK;15/12/2026 16:38;;02:00:00;12:30:00;;;NO
-554;16/12/2026;10:45:00;Obra;LUNARDI- PUEBLA TORRE 0 Y TORRE 1                 ;;juan pablo gutierrez;Retiro por devolución de obra;retirar acoplado con casetones;Mercado_Juan;Camion710_LNY664;;Agendado;15/12/2026 16:41;;03:00:00;13:45:00;;;SI
+554;16/12/2026;10:45:00;Obra;LUNARDI- PUEBLA TORRE 0 Y TORRE 1                 ;;juan pablo gutierrez;Retiro por devolución de obra;retirar acoplado con casetones;Mercado_Juan;Camion710_LNY664;;Agendado;15/12/2026 16:41;;03:00:00;13:45:00;;;NO
 555;16/12/2026;08:15:00;Obra;LUNARDI- PUEBLA TORRE 0 Y TORRE 1                 ;;martin ocampo;Obra - Entrega urgente;retirar arena de mixon y llevar a linea;Balmaceda_Luis;Ford350_VXJ313;;Agendado;15/12/2026 17:33;;02:00:00;10:15:00;;;NO
-557;16/12/2026;15:45:00;Proveedor;ZINGUERIA SUPER CHAPA;JUAN B JUSTO 40 - RIO CUARTO;emanuel peruchin;Retiro Proveedor;retirar pasa muros chapas;Rodriguez_Rafael;Pick up KANGOO_JJY978;;Agendado;16/12/2026 12:40;;01:00:00;16:45:00;;;SI
+557;16/12/2026;15:45:00;Proveedor;ZINGUERIA SUPER CHAPA;JUAN B JUSTO 40 - RIO CUARTO;emanuel peruchin;Retiro Proveedor;retirar pasa muros chapas;Rodriguez_Rafael;Pick up KANGOO_JJY978;;Agendado;16/12/2026 12:40;;01:00:00;16:45:00;;;NO
 553;17/12/2026;08:15:00;Obra;CROATTO - CORDON CUNETA                           ;;ali chaijale;Retiro por devolución de obra;retirar acoplado con moldes;Mercado_Juan;Camion710_LNY664;;Agendado;15/12/2026 16:39;;03:00:00;11:15:00;;;SI
 556;17/12/2026;12:30:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;EDUARDO CONIGLIO;Retiro por devolución de obra;RETIRAR MARTILLOS Y COMPRESOR;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;16/12/2026 09:14;;02:00:00;14:30:00;;;SI
-558;17/12/2026;12:00:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;coniglio eduerdo;Retiro por devolución de obra;retirar martillos y prolongaciones;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;16/12/2026 12:41;;02:00:00;14:00:00;;;SI
+558;17/12/2026;12:00:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;coniglio eduerdo;Retiro por devolución de obra;retirar martillos y prolongaciones;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;16/12/2026 12:41;;02:00:00;14:00:00;;;NO
 555;16/12/2026;08:15:00;Obra;LUNARDI- PUEBLA TORRE 0 Y TORRE 1                 ;;martin ocampo;Obra - Entrega urgente;retirar arena de mixon y llevar a linea;Balmaceda_Luis;Ford350_VXJ313;;Finalizado OK;16/12/2026 12:42;;02:00:00;10:15:00;;;NO
 551;16/12/2026;08:15:00;Obra;BOSCO HORACIO - TAMBO SAMPACHO                    ;;agustin aruza;Otro;cargar moldes en mixon;Mercado_Juan;Camion710_LNY664;;Finalizado OK;16/12/2026 12:42;;01:00:00;09:15:00;;;NO
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
+552;16/12/2026;15:30:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;eduardo coniglio;Otro;retiro de herramientas;Mercado_Juan;Camion710_LNY664;;Finalizado OK;16/12/2026 16:03;;02:00:00;17:30:00;;;NO
+554;16/12/2026;10:45:00;Obra;LUNARDI- PUEBLA TORRE 0 Y TORRE 1                 ;;juan pablo gutierrez;Retiro por devolución de obra;retirar acoplado con casetones;Mercado_Juan;Camion710_LNY664;;Finalizado OK;16/12/2026 16:03;;03:00:00;13:45:00;;;NO
+558;17/12/2026;12:00:00;Obra;PONCE AMPLIACION DE ESTACION GNC;;coniglio eduerdo;Retiro por devolución de obra;retirar martillos y prolongaciones;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;16/12/2026 16:04;;02:00:00;14:00:00;;;NO
+557;16/12/2026;15:45:00;Proveedor;ZINGUERIA SUPER CHAPA;JUAN B JUSTO 40 - RIO CUARTO;emanuel peruchin;Retiro Proveedor;retirar pasa muros chapas;Rodriguez_Rafael;Pick up KANGOO_JJY978;;Finalizado OK;16/12/2026 16:04;;01:00:00;16:45:00;;;NO
+559;17/12/2027;15:15:00;Proveedor;ROBERTO GENTILE;SAN MARTIN 2140 - RIO CUARTO;MARTIN OCAMPO;Retiro Proveedor;RETIRAR 20 PLACAS PVC BARBIERI;Mercado_Juan;Camion710_LNY664;;Agendado;16/12/2026 16:06;;02:00:00;17:15:00;;;SI
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
