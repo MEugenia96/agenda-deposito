@@ -1129,9 +1129,9 @@
 561;21/12/2026;08:30:00;Proveedor;LA ELENENSE;RUTA NAC 36 KM 666 - RIO CUARTO;;Retiro Proveedor;retirar zocalos;Mercado_Juan;Pick up KANGOO_JJY978;;Finalizado OK;21/12/2026 12:02;;01:00:00;09:30:00;;;NO
 561;21/12/2026;08:30:00;Proveedor;LA ELENENSE;RUTA NAC 36 KM 666 - RIO CUARTO;;Retiro Proveedor;retirar zocalos;Mercado_Juan;Pick up KANGOO_JJY978;;Cancelado;21/12/2026 15:47;mala planificacion;01:00:00;09:30:00;;;NO
 560;22/12/2026;08:00:00;Obra;CROATTO - CORDON CUNETA                           ;;ali chaijale;Retiro por devolución de obra;retiro de moldes;Mercado_Juan;Camion710_LNY664;6.5 metros;Cancelado;21/12/2026 15:48;mala planificacion;03:00:00;11:00:00;;;NO
+563;22/12/2026;08:30:00;Obra;ING LUNARDI SRL- TORRE LÍNEA;;ocampo martin;Obra - Entrega programada;llevar malla de 5 x 5;Mercado_Juan;Camion710_LNY664;;Agendado;22/12/2026 07:41;;01:00:00;09:30:00;;;SI
+564;22/12/2026;08:45:00;Proveedor;PINTURERIA COLORPINT;AV MARCELO T DE ALVEAR 632 - RIO CUARTO;rafael rodriguez;Retiro Proveedor;retirar latex amarillo;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;22/12/2026 07:42;;01:00:00;09:45:00;;;SI
 562;23/12/2026;08:15:00;Obra;CROATTO - CORDON CUNETA                           ;;chaijale ali;Obra - Entrega programada;retirar moldes y maderas;Mercado_Juan;Camion710_LNY664;6.5 metros;Agendado;21/12/2026 15:49;;06:00:00;14:15:00;;;SI
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
