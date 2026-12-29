@@ -1138,11 +1138,11 @@
 564;22/12/2026;08:45:00;Proveedor;PINTURERIA COLORPINT;AV MARCELO T DE ALVEAR 632 - RIO CUARTO;rafael rodriguez;Retiro Proveedor;retirar latex amarillo;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;22/12/2026 10:35;;01:00:00;09:45:00;;;NO
 565;22/12/2026;09:15:00;Obra;BOEHLER CASTRO - DESARROLLO ELA                   ;;herrera romam;Obra - Entrega programada;llevar los cutter;Mercado_Juan;Camion710_LNY664;;Finalizado OK;22/12/2026 10:35;;02:00:00;11:15:00;;;NO
 566;22/12/2026;08:30:00;Obra;MIXON - TABIQUE PERIMETRAL    ;;leyte ezequiel;Retiro por devolución de obra;retirar vibrador  y prlongacion;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;22/12/2026 10:35;;01:00:00;09:30:00;;;NO
-567;28/12/2026;08:15:00;Obra;ING LUNARDI SRL- TORRE LÍNEA;;OCAMPO MARTIN;Obra - Entrega programada;DEJAR ACOPLADO LARGO;Mercado_Juan;Camion710_LNY664;;Agendado;22/12/2026 14:21;;02:00:00;10:15:00;;;SI
+567;28/12/2026;08:15:00;Obra;ING LUNARDI SRL- TORRE LÍNEA;;OCAMPO MARTIN;Obra - Entrega programada;DEJAR ACOPLADO LARGO;Mercado_Juan;Camion710_LNY664;;Agendado;22/12/2026 14:21;;02:00:00;10:15:00;;;NO
 562;23/12/2026;08:15:00;Obra;CROATTO - CORDON CUNETA                           ;;chaijale ali;Obra - Entrega programada;retirar moldes y maderas;Mercado_Juan;Camion710_LNY664;6.5 metros;Finalizado OK;28/12/2026 07:29;;06:00:00;14:15:00;;;NO
-568;28/12/2024;09:30:00;Otro;PROVEDORES VARIOS;VARIOS;rafael rodriguez;Retiro Proveedor;compras varias torre linea;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;28/12/2026 07:30;;02:00:00;11:30:00;;;SI
-;;;;;;;;;;;;;;;;;;;
-;;;;;;;;;;;;;;;;;;;
+568;28/12/2024;09:30:00;Otro;PROVEDORES VARIOS;VARIOS;rafael rodriguez;Retiro Proveedor;compras varias torre linea;Bertorello_Leonel;Pick up KANGOO_JJY978;;Agendado;28/12/2026 07:30;;02:00:00;11:30:00;;;NO
+567;28/12/2026;08:15:00;Obra;ING LUNARDI SRL- TORRE LÍNEA;;OCAMPO MARTIN;Obra - Entrega programada;DEJAR ACOPLADO LARGO;Mercado_Juan;Camion710_LNY664;;Finalizado OK;29/12/2026 08:04;;02:00:00;10:15:00;;;NO
+568;28/12/2024;09:30:00;Otro;PROVEDORES VARIOS;VARIOS;rafael rodriguez;Retiro Proveedor;compras varias torre linea;Bertorello_Leonel;Pick up KANGOO_JJY978;;Finalizado OK;29/12/2026 08:04;;02:00:00;11:30:00;;;NO
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;;;;;;;;;;;
